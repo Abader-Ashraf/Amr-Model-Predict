@@ -1,5 +1,5 @@
 # AMR Resistance Predictor
-
+https://amr-model-predict.streamlit.app/
 Early estimate of the probability that a bacterial isolate resists an antibiotic, from 4 genome gene counts. One calibrated model (HistGradientBoosting + isotonic calibration) for **3 bacteria groups, 25 antibiotics, 40 valid pairs**, trained on 251,559 public laboratory tests (NCBI Pathogen Detection; mostly USA/Canada). Streamlit app with a per-pair reliability indicator.
 
 | Held-out test | ROC-AUC | Recall | Precision |
