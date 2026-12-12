@@ -1,0 +1,61 @@
+taxgroup_name,antibiotic,number_amr_genes,number_core_amr_genes,number_virulence_genes,number_stress_genes,probability
+E.coli and Shigella,ciprofloxacin,4,1,25,1,0.010978043912175649
+Salmonella enterica,nalidixic acid,6,4,43,6,0.007858783702091646
+Salmonella enterica,chloramphenicol,3,1,40,4,0.0007555723460521345
+Salmonella enterica,chloramphenicol,3,1,26,4,0.004315659679408138
+E.coli and Shigella,amikacin,11,8,12,9,0.01857102353274738
+Salmonella enterica,ceftriaxone,2,0,27,3,0.0031171271190059352
+Salmonella enterica,trimethoprim-sulfamethoxazole,2,0,28,3,0.0
+E.coli and Shigella,gentamicin,9,5,19,2,0.1291390728476821
+E.coli and Shigella,chloramphenicol,7,4,7,2,0.026258992805755395
+E.coli and Shigella,ciprofloxacin,5,1,16,2,0.007858783702091646
+E.coli and Shigella,trimethoprim-sulfamethoxazole,3,0,4,17,0.005883526126844834
+E.coli and Shigella,tetracycline,10,8,23,13,0.857308584686775
+E.coli and Shigella,amoxicillin-clavulanic acid,3,0,16,2,0.01196761703625484
+Salmonella enterica,ampicillin,4,2,40,4,0.4442733990147783
+E.coli and Shigella,cefoxitin,7,5,13,1,0.2752257557911268
+E.coli and Shigella,ceftriaxone,5,2,15,2,0.06615776081424936
+Campylobacter jejuni,tetracycline,0,0,0,1,0.004821192052980133
+E.coli and Shigella,ampicillin,14,11,25,20,0.8521183053557154
+Salmonella enterica,trimethoprim-sulfamethoxazole,5,3,43,6,0.0031171271190059352
+Salmonella enterica,nalidixic acid,7,5,18,22,0.01857102353274738
+Salmonella enterica,sulfisoxazole,3,1,40,19,0.004821192052980133
+E.coli and Shigella,ceftazidime,15,12,18,2,0.4871515679442511
+E.coli and Shigella,amoxicillin-clavulanic acid,8,5,18,4,0.17882352941176471
+E.coli and Shigella,ceftriaxone,3,0,2,12,0.005883526126844834
+E.coli and Shigella,trimethoprim-sulfamethoxazole,4,1,9,2,0.004821192052980133
+Salmonella enterica,chloramphenicol,3,1,34,3,0.0031171271190059352
+Salmonella enterica,kanamycin,2,0,29,3,0.00818370587516795
+E.coli and Shigella,sulfisoxazole,9,6,15,5,0.8200455580865603
+E.coli and Shigella,levofloxacin,4,1,19,2,0.0031171271190059352
+E.coli and Shigella,meropenem,6,3,27,2,0.004315659679408138
+Salmonella enterica,tetracycline,5,3,35,4,0.9237435008665511
+E.coli and Shigella,amikacin,5,3,7,2,0.010063254744105807
+E.coli and Shigella,ceftriaxone,5,2,24,2,0.09140369967355821
+Salmonella enterica,sulfisoxazole,2,0,21,3,0.010063254744105807
+Salmonella enterica,cefoxitin,2,0,18,4,0.0031171271190059352
+Salmonella enterica,amoxicillin-clavulanic acid,2,0,30,3,0.0031171271190059352
+Salmonella enterica,amoxicillin-clavulanic acid,2,0,40,3,0.0031171271190059352
+Salmonella enterica,nalidixic acid,5,3,43,6,0.0031171271190059352
+Salmonella enterica,streptomycin,10,8,29,12,0.9460829493087558
+Salmonella enterica,ceftiofur,5,3,35,18,0.01857102353274738
+Campylobacter jejuni,nalidixic acid,7,7,0,1,0.4442733990147783
+Salmonella enterica,ceftriaxone,3,1,20,4,0.034517045454545446
+Salmonella enterica,ceftriaxone,2,0,44,3,0.0031171271190059352
+Salmonella enterica,sulfisoxazole,6,4,33,3,0.1461611076148521
+E.coli and Shigella,imipenem,3,0,22,2,0.0031171271190059352
+E.coli and Shigella,ertapenem,3,0,5,2,0.005883526126844834
+Campylobacter jejuni,tetracycline,2,2,0,0,0.6332741567334516
+Salmonella enterica,ceftiofur,3,1,23,3,0.06615776081424936
+Salmonella enterica,streptomycin,6,4,43,6,0.1719188767550702
+E.coli and Shigella,ampicillin,3,0,26,2,0.034517045454545446
+Campylobacter jejuni,nalidixic acid,2,2,0,0,0.1461611076148521
+Salmonella enterica,chloramphenicol,2,0,38,3,0.0007451564828614009
+Salmonella enterica,ciprofloxacin,5,3,35,5,0.004821192052980133
+E.coli and Shigella,ceftriaxone,18,14,16,3,0.5124481327800829
+E.coli and Shigella,chloramphenicol,6,3,1,2,0.026258992805755395
+E.coli and Shigella,ceftazidime,7,4,17,2,0.2296
+Salmonella enterica,ciprofloxacin,5,3,35,4,0.004821192052980133
+E.coli and Shigella,trimethoprim-sulfamethoxazole,3,0,2,30,0.0031171271190059352
+E.coli and Shigella,tetracycline,3,0,5,2,0.00818370587516795
+E.coli and Shigella,tetracycline,8,5,15,2,0.5151515151515152

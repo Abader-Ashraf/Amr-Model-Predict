@@ -1,0 +1,8 @@
+# Exact versions the model was built and verified with.
+# verify_model.py and the app REFUSE to run if scikit-learn differs, or numpy/pandas/joblib differ in major.minor.
+# Use Python 3.13 (the version the model was built on); 3.12 also works.
+scikit-learn==1.9.1
+pandas==3.0.5
+numpy==2.5.3
+joblib==1.6.0
+streamlit>=1.40   # best: pin the exact version you tested the design with (run: pip show streamlit)
