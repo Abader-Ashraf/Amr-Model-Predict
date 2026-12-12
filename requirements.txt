@@ -5,4 +5,4 @@ scikit-learn==1.9.1
 pandas==3.0.5
 numpy==2.5.3
 joblib==1.6.0
-streamlit>=1.40   # best: pin the exact version you tested the design with (run: pip show streamlit)
+streamlit>=1.68   # best: pin the exact version you tested the design with (run: pip show streamlit)
